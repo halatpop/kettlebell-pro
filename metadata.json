@@ -1,0 +1,8 @@
+{
+  "name": "Kettlebell Timer",
+  "description": "スマホで使える時間管理型ケトルベル・インターバルトレーニングアプリ。種目・セット数・目標時間・音声ガイドを自由にカスタマイズできます。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
